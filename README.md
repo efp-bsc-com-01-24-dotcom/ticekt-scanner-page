@@ -47,6 +47,10 @@ Vite embeds every `VITE_*` value into the public frontend bundle. Use these vari
 
 The gallery deliberately contains labelled placeholders, not fabricated app screenshots. In `src/App.jsx`, replace the placeholder content in `AppPreview` with `<img>` elements for approved screenshots, and add the image files under `public/`. Use descriptive `alt` text and preserve the device-frame layout.
 
+## Official app icon
+
+The supplied Ticket Scanner icon is stored unchanged at `public/ticket-scanner-icon.png`. The navigation and footer brands, phone mockup app icon, download details, About illustration, and browser favicon all use this asset.
+
 ## Deploy to Vercel
 
 1. Push the project to a GitHub repository and import it in [Vercel](https://vercel.com/new).

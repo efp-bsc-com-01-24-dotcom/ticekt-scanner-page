@@ -111,9 +111,7 @@ function Brand({ light = false }) {
       href="#home"
       aria-label="Ticket Scanner home"
     >
-      <span className="brand-mark" aria-hidden="true">
-        <ScanLine size={21} strokeWidth={2.25} />
-      </span>
+      <img className="brand-mark" src="/ticket-scanner-icon.png" alt="" />
       <span className="brand-name">
         ticket<span>scan</span>
       </span>
@@ -248,7 +246,7 @@ function PhoneMockup() {
         <div className="phone-screen">
           <div className="phone-status"><span>9:41</span><span>●●●  ▰</span></div>
           <div className="phone-heading">
-            <div className="phone-app-icon"><ScanLine size={17} /></div>
+            <img className="phone-app-icon" src="/ticket-scanner-icon.png" alt="" />
             <div><strong>Good evening</strong><small>Ready to scan?</small></div>
             <span className="phone-avatar">JS</span>
           </div>
@@ -465,7 +463,9 @@ function DownloadSection() {
         </div>
         <div className="download-info" data-reveal>
           <div className="download-info-head">
-            <span className="download-info-icon"><Smartphone size={21} /></span>
+            <span className="download-info-icon">
+              <img src="/ticket-scanner-icon.png" alt="" />
+            </span>
             <span><strong>Ticket Scanner</strong><small>Android application</small></span>
             <span className="download-info-badge">ANDROID</span>
           </div>
@@ -509,7 +509,7 @@ function About() {
     <section className="section about-section" id="about">
       <div className="container about-layout">
         <div className="about-mark" data-reveal aria-hidden="true">
-          <div className="about-mark-ring"><TicketCheck size={50} strokeWidth={1.35} /></div>
+          <img className="about-brand-icon" src="/ticket-scanner-icon.png" alt="" />
           <span className="about-mark-caption">A BETTER WAY IN</span>
           <span className="about-decoration decoration-a">✳</span>
           <span className="about-decoration decoration-b">✦</span>
